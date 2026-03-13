@@ -139,14 +139,7 @@ Career data is loaded from `data/careers.json` at startup, making it easy to add
 
 ---
 
-## 💬 Viva Presentation Points
 
-- "This project demonstrates a full-stack web application using the Flask micro-framework."
-- "The chatbot logic uses keyword scoring and a decision tree approach — no external AI APIs are required."
-- "Career data is decoupled from the code via a JSON file, making the project easily extensible."
-- "The frontend uses vanilla JavaScript with Fetch API for asynchronous communication with the Flask backend."
-- "The UI is built with pure CSS featuring animations, CSS variables for theming, and responsive design."
-- "Session state is maintained server-side using an in-memory dictionary keyed by a client-generated session ID."
 
 ---
 
