@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PathBot — AI Career Advisor</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── Animated background grid ─────────────────────────────────────── -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow glow-1" aria-hidden="true"></div>
+  <div class="bg-glow glow-2" aria-hidden="true"></div>
+
+  <!-- ── App shell ─────────────────────────────────────────────────────── -->
+  <div class="app-shell">
+
+    <!-- Header -->
+    <header class="chat-header">
+      <div class="header-left">
+        <div class="bot-avatar" aria-label="PathBot avatar">🤖</div>
+        <div class="header-info">
+          <span class="bot-name">PathBot</span>
+          <span class="bot-status"><span class="status-dot"></span>AI Career Advisor</span>
+        </div>
+      </div>
+      <div class="header-right">
+        <button id="resetBtn" class="icon-btn" title="Reset chat" aria-label="Reset chat">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="1 4 1 10 7 10"></polyline>
+            <path d="M3.51 15a9 9 0 1 0 .49-4.95"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Chat window -->
+    <main class="chat-window" id="chatWindow" role="log" aria-live="polite" aria-label="Chat messages">
+      <!-- Messages injected here by JS -->
+    </main>
+
+    <!-- Suggestion chips -->
+    <div class="chips-row" id="chipsRow" aria-label="Quick suggestions">
+      <button class="chip" data-msg="Math, Coding and Algorithms">🧮 Math &amp; Coding</button>
+      <button class="chip" data-msg="Design, Art and Creativity">🎨 Design &amp; Art</button>
+      <button class="chip" data-msg="Business, Marketing and Management">💼 Business</button>
+      <button class="chip" data-msg="Data, Statistics and Research">📊 Data &amp; Research</button>
+      <button class="chip" data-msg="AI, Machine Learning and Automation">🤖 AI &amp; ML</button>
+      <button class="chip" data-msg="Cybersecurity and Networking">🔐 Cybersecurity</button>
+    </div>
+
+    <!-- Input bar -->
+    <footer class="input-bar">
+      <input
+        type="text"
+        id="userInput"
+        class="msg-input"
+        placeholder="Type your message…"
+        autocomplete="off"
+        aria-label="Message input"
+        maxlength="300"
+      />
+      <button id="sendBtn" class="send-btn" aria-label="Send message">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="22" y1="2" x2="11" y2="13"></line>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+        </svg>
+      </button>
+    </footer>
+
+  </div><!-- /app-shell -->
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

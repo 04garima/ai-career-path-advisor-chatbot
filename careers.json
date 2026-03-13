@@ -1,0 +1,140 @@
+{
+  "careers": {
+    "software_developer": {
+      "title": "Software Developer",
+      "emoji": "💻",
+      "description": "Build applications, websites, and software systems that power the digital world.",
+      "keywords": ["coding", "programming", "software", "web", "apps", "java", "python", "javascript", "logic", "problem solving", "technical"],
+      "required_skills": ["Programming logic", "Data structures & algorithms", "Version control (Git)", "Problem solving", "Debugging", "System design"],
+      "tools": ["VS Code", "Git & GitHub", "Docker", "Postman", "Linux/Terminal", "SQL databases"],
+      "languages": ["Python", "JavaScript", "Java", "C++", "TypeScript"],
+      "resources": [
+        {"name": "The Odin Project", "url": "https://www.theodinproject.com"},
+        {"name": "freeCodeCamp", "url": "https://www.freecodecamp.org"},
+        {"name": "CS50 by Harvard (free)", "url": "https://cs50.harvard.edu"},
+        {"name": "LeetCode (practice)", "url": "https://leetcode.com"}
+      ],
+      "salary_range": "₹5L – ₹30L+ per annum",
+      "work_type": "technical"
+    },
+    "data_scientist": {
+      "title": "Data Scientist",
+      "emoji": "📊",
+      "description": "Extract insights from data to drive business decisions using statistics, ML, and visualizations.",
+      "keywords": ["data", "statistics", "math", "analysis", "patterns", "numbers", "research", "ml", "machine learning", "analytics"],
+      "required_skills": ["Statistics & probability", "Data wrangling", "Machine learning", "Data visualization", "SQL", "Python/R programming"],
+      "tools": ["Python (Pandas, NumPy)", "Jupyter Notebook", "Tableau", "Power BI", "SQL", "Scikit-learn"],
+      "languages": ["Python", "R", "SQL"],
+      "resources": [
+        {"name": "Kaggle (free courses + datasets)", "url": "https://www.kaggle.com"},
+        {"name": "Google Data Analytics Certificate", "url": "https://grow.google/certificates/data-analytics"},
+        {"name": "StatQuest with Josh Starmer (YouTube)", "url": "https://www.youtube.com/@statquest"},
+        {"name": "DataCamp", "url": "https://www.datacamp.com"}
+      ],
+      "salary_range": "₹6L – ₹35L+ per annum",
+      "work_type": "research"
+    },
+    "ui_ux_designer": {
+      "title": "UI/UX Designer",
+      "emoji": "🎨",
+      "description": "Design beautiful, intuitive digital experiences that users love — bridging creativity and functionality.",
+      "keywords": ["design", "creative", "ui", "ux", "art", "visual", "aesthetic", "wireframe", "prototype", "user experience", "color", "graphics"],
+      "required_skills": ["User research", "Wireframing & prototyping", "Visual design principles", "Interaction design", "Usability testing", "Color theory & typography"],
+      "tools": ["Figma", "Adobe XD", "Sketch", "InVision", "Photoshop", "Illustrator", "Zeplin"],
+      "languages": ["Basic HTML/CSS (helpful)", "No-code tools"],
+      "resources": [
+        {"name": "Google UX Design Certificate (Coursera)", "url": "https://www.coursera.org/professional-certificates/google-ux-design"},
+        {"name": "Figma Tutorial (official)", "url": "https://www.figma.com/resources/learn-design"},
+        {"name": "Nielsen Norman Group Articles", "url": "https://www.nngroup.com/articles"},
+        {"name": "Dribbble (for inspiration)", "url": "https://dribbble.com"}
+      ],
+      "salary_range": "₹4L – ₹25L+ per annum",
+      "work_type": "creative"
+    },
+    "product_manager": {
+      "title": "Product Manager",
+      "emoji": "🧭",
+      "description": "Lead product strategy, coordinate teams, and turn ideas into successful market-ready products.",
+      "keywords": ["management", "leadership", "business", "strategy", "planning", "team", "communication", "product", "organizing", "coordination"],
+      "required_skills": ["Strategic thinking", "Communication & leadership", "Data analysis", "Roadmap planning", "Stakeholder management", "Agile/Scrum methodology"],
+      "tools": ["Jira", "Confluence", "Notion", "Trello", "Figma", "Google Analytics", "Mixpanel"],
+      "languages": ["SQL (basic)", "No heavy coding required"],
+      "resources": [
+        {"name": "Product School (free resources)", "url": "https://productschool.com/free-product-management-resources"},
+        {"name": "Shreyas Doshi on Twitter/X", "url": "https://twitter.com/shreyas"},
+        {"name": "Lenny's Newsletter", "url": "https://www.lennysnewsletter.com"},
+        {"name": "PM Exercises", "url": "https://www.pmexercises.com"}
+      ],
+      "salary_range": "₹8L – ₹40L+ per annum",
+      "work_type": "management"
+    },
+    "ai_ml_engineer": {
+      "title": "AI / ML Engineer",
+      "emoji": "🤖",
+      "description": "Build intelligent systems — train models, deploy AI, and push the boundary of what machines can do.",
+      "keywords": ["ai", "ml", "artificial intelligence", "machine learning", "deep learning", "neural", "algorithms", "automation", "data", "coding", "math", "research"],
+      "required_skills": ["Python programming", "Linear algebra & calculus", "ML algorithms", "Deep learning (CNNs, RNNs, Transformers)", "Model deployment", "Cloud platforms"],
+      "tools": ["TensorFlow", "PyTorch", "Hugging Face", "Scikit-learn", "AWS/GCP/Azure", "MLflow", "CUDA"],
+      "languages": ["Python", "R", "Julia (optional)"],
+      "resources": [
+        {"name": "fast.ai (practical deep learning)", "url": "https://www.fast.ai"},
+        {"name": "Andrew Ng's ML Course (Coursera)", "url": "https://www.coursera.org/specializations/machine-learning-introduction"},
+        {"name": "Hugging Face Courses (free)", "url": "https://huggingface.co/learn"},
+        {"name": "Papers With Code", "url": "https://paperswithcode.com"}
+      ],
+      "salary_range": "₹8L – ₹50L+ per annum",
+      "work_type": "technical"
+    },
+    "digital_marketer": {
+      "title": "Digital Marketer",
+      "emoji": "📣",
+      "description": "Grow brands online through SEO, social media, content, ads, and data-driven marketing campaigns.",
+      "keywords": ["marketing", "social media", "content", "communication", "business", "creative", "seo", "advertising", "branding", "writing", "strategy"],
+      "required_skills": ["SEO & SEM", "Content creation & copywriting", "Social media management", "Email marketing", "Analytics & reporting", "Paid advertising (Google, Meta)"],
+      "tools": ["Google Analytics", "Google Ads", "Meta Business Suite", "Mailchimp", "Canva", "SEMrush", "HubSpot"],
+      "languages": ["No coding required", "Basic HTML helpful"],
+      "resources": [
+        {"name": "Google Digital Garage (free)", "url": "https://learndigital.withgoogle.com/digitalgarage"},
+        {"name": "HubSpot Academy (free certifications)", "url": "https://academy.hubspot.com"},
+        {"name": "Neil Patel Blog", "url": "https://neilpatel.com/blog"},
+        {"name": "Moz Beginner's Guide to SEO", "url": "https://moz.com/beginners-guide-to-seo"}
+      ],
+      "salary_range": "₹3L – ₹20L+ per annum",
+      "work_type": "creative"
+    },
+    "cybersecurity_analyst": {
+      "title": "Cybersecurity Analyst",
+      "emoji": "🔐",
+      "description": "Protect systems, networks, and data from cyber threats, breaches, and attacks.",
+      "keywords": ["security", "hacking", "network", "ethical hacking", "cyber", "protection", "firewall", "encryption", "technical", "problem solving"],
+      "required_skills": ["Networking fundamentals", "Linux & scripting", "Ethical hacking concepts", "Cryptography basics", "Incident response", "Vulnerability assessment"],
+      "tools": ["Kali Linux", "Wireshark", "Metasploit", "Burp Suite", "Nmap", "SIEM tools"],
+      "languages": ["Python", "Bash", "PowerShell"],
+      "resources": [
+        {"name": "TryHackMe (beginner friendly)", "url": "https://tryhackme.com"},
+        {"name": "Hack The Box", "url": "https://www.hackthebox.com"},
+        {"name": "CompTIA Security+ Study Guide", "url": "https://www.comptia.org/certifications/security"},
+        {"name": "Cybrary (free courses)", "url": "https://www.cybrary.it"}
+      ],
+      "salary_range": "₹5L – ₹30L+ per annum",
+      "work_type": "technical"
+    },
+    "cloud_architect": {
+      "title": "Cloud Architect",
+      "emoji": "☁️",
+      "description": "Design and manage cloud infrastructure that powers modern scalable applications globally.",
+      "keywords": ["cloud", "aws", "azure", "infrastructure", "devops", "networking", "servers", "technical", "system design", "scaling"],
+      "required_skills": ["Cloud platforms (AWS/Azure/GCP)", "Networking & security", "DevOps & CI/CD", "Containerization (Docker/Kubernetes)", "Infrastructure as Code", "Cost optimization"],
+      "tools": ["AWS / Azure / GCP", "Terraform", "Docker", "Kubernetes", "Jenkins", "Ansible"],
+      "languages": ["Python", "Bash", "YAML/JSON"],
+      "resources": [
+        {"name": "AWS Free Tier + Training", "url": "https://aws.amazon.com/training"},
+        {"name": "A Cloud Guru", "url": "https://acloudguru.com"},
+        {"name": "Google Cloud Skills Boost (free)", "url": "https://cloudskillsboost.google"},
+        {"name": "KodeKloud (DevOps hands-on)", "url": "https://kodekloud.com"}
+      ],
+      "salary_range": "₹10L – ₹60L+ per annum",
+      "work_type": "technical"
+    }
+  }
+}
